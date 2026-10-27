@@ -21,4 +21,4 @@ The main changes in the last three releases, in plain words. The full list is in
 
 ## v0.0.29
 
-- The touch screen now says IFS everywhere it used to say AMS: in the messages, the setup wizard and the print start text.
+- The touch screen says IFS everywhere: in the messages, the setup wizard and the print start text.
