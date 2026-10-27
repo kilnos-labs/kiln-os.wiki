@@ -1,5 +1,7 @@
 # IFS Filament Unit
 
+*The four-colour filament unit: four spools, one per slot.*
+
 The IFS is the four-colour filament unit for the AD5X. It holds four spools, one in each slot, and feeds the filament to the toolhead. Each slot works like a tool: when your slicer asks for tool 1, 2, 3 or 4, the printer switches to the matching slot.
 
 ## What it does

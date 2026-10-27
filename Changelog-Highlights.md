@@ -1,5 +1,7 @@
 # Changelog Highlights
 
+*What changed in the last three releases, in plain words.*
+
 The main changes in the last three releases, in plain words. The full list is in the project's CHANGELOG.md.
 
 ## v0.0.31
@@ -16,9 +18,6 @@ The main changes in the last three releases, in plain words. The full list is in
 - The board fan stays on during long macros, such as bed levelling, and turns off 30 seconds after the print or motors stop.
 - Wi-Fi no longer crashes at start-up on some USB adapters.
 - Wi-Fi regional settings are built into the system, so the country is set correctly.
-
-## v0.0.30
-
 
 ## v0.0.29
 

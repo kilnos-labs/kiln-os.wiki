@@ -1,5 +1,7 @@
 # Updates
 
+*Update Kiln OS from Fluidd, with no computer or USB stick.*
+
 Kiln OS can update itself from Fluidd. You do not need a computer or a USB stick.
 
 ## Update Kiln OS from Fluidd

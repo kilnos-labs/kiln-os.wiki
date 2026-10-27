@@ -1,5 +1,7 @@
 # Install Kiln OS
 
+*Install Kiln OS on an AD5X with stock firmware, or go back to stock.*
+
 This page shows how to install Kiln OS on a Flashforge Adventurer 5X that runs its stock firmware. It also shows how to go back to stock.
 
 > **Warning: back up first.** Kiln OS does not use your old settings. It does not use your `printer.cfg`, your macros, your saved bed mesh, your PID or input shaper results, your Fluidd or Mainsail settings, or your print history. Before you install, download the `config` folder in Fluidd or Mainsail and keep it somewhere safe.

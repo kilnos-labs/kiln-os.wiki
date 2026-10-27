@@ -1,5 +1,7 @@
 # Troubleshooting
 
+*Common problems and what to try first.*
+
 Start here when something does not work. Each problem has a short fix. If the fix does not help, report the problem on the [GitHub Issues page](https://github.com/djvalic/kiln-os/issues) and include the logs described at the bottom of this page.
 
 ## The IFS says "not available"
@@ -19,7 +21,7 @@ More about the unit: [[IFS-Filament-Unit]].
 - If the install USB stick is still in, the stick is not run again. You will see "Not installed". Take the stick out, then use the retry marker or the `--retry` option. See [[Install]].
 - The install log is saved on the stick, or at `/usr/data/ad5x/install/install.log` over SSH.
 
-## The screen shows "AD5X recovery" with an orange logo
+## The screen shows "AD5X recovery"
 
 The main Kiln OS system did not finish starting. The printer is now in the recovery system. This is safe. You can:
 
