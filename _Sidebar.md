@@ -7,3 +7,4 @@
 - [[Troubleshooting]]
 - [[Changelog Highlights|Changelog-Highlights]]
 - [[Hall of Bugs-ame|Hall-of-Bugs-ame]]
+- [[Sponsoring]]

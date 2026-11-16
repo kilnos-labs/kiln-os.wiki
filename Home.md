@@ -14,9 +14,14 @@ Kiln OS is a free replacement for the firmware that comes on the Flashforge Adve
 - [[Troubleshooting]]: common problems and what to try first.
 - [[Changelog-Highlights]]: the main changes in the last three releases.
 - [[Hall-of-Bugs-ame]]: thank you to the people who report bugs.
+- [[Sponsoring]]: how to sponsor Kiln OS, and what sponsoring does and doesn't mean.
 
 ## Found a bug?
 
 Please report it on the GitHub Issues page: https://github.com/djvalic/kiln-os/issues
 
 A good report says what you were doing, what you expected, and what happened instead. If you can, add the log files from Fluidd (the Klipper log, and `wifi.log` for Wi-Fi problems). Do not post passwords or Wi-Fi keys in a report.
+
+## Sponsoring
+
+Kiln OS is a hobby project I work on for fun. If you'd like to say thanks, you can sponsor it at https://github.com/sponsors/djvalic. Sponsoring is a thank-you and always optional: it doesn't make issues or requests go any faster, and nothing is held back for sponsors. More on the [[Sponsoring]] page.
