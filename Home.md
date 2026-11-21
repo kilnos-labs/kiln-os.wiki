@@ -22,6 +22,12 @@ Please report it on the GitHub Issues page: https://github.com/djvalic/kiln-os/i
 
 A good report says what you were doing, what you expected, and what happened instead. If you can, add the log files from Fluidd (the Klipper log, and `wifi.log` for Wi-Fi problems). Do not post passwords or Wi-Fi keys in a report.
 
+## Questions and chat
+
+The Kiln OS Discord is for questions, prints, macros and mods: https://discord.gg/nyAj7VY9Eh
+
+Bugs and feature requests still go on the GitHub Issues page above. That is where fixes are tracked, and a bug mentioned on Discord also gets a GitHub issue.
+
 ## Sponsoring
 
 Kiln OS is a hobby project I work on for fun. If you'd like to say thanks, you can sponsor it at https://github.com/sponsors/djvalic. Sponsoring is a thank-you and always optional: it doesn't make issues or requests go any faster, and nothing is held back for sponsors. More on the [[Sponsoring]] page.

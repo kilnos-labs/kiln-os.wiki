@@ -8,3 +8,4 @@
 - [[Changelog Highlights|Changelog-Highlights]]
 - [[Hall of Bugs-ame|Hall-of-Bugs-ame]]
 - [[Sponsoring]]
+- [Discord](https://discord.gg/nyAj7VY9Eh)
