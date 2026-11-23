@@ -2,6 +2,9 @@
 
 - [[Home]]
 - [[Install]]
+- [[Quick Setup|Quick-Setup]]
+- [[Settings Guide|Settings-Guide]]
+- [[Fine Tuning|Fine-Tuning]]
 - [[Updates]]
 - [[IFS Filament Unit|IFS-Filament-Unit]]
 - [[Troubleshooting]]

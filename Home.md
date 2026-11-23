@@ -9,6 +9,9 @@ Kiln OS is a free replacement for the firmware that comes on the Flashforge Adve
 ## Pages
 
 - [[Install]]: how to install Kiln OS on an AD5X, and how to go back to stock.
+- [[Quick-Setup]]: the first hour after installing: the setup wizard step by step, and what to check afterwards.
+- [[Settings-Guide]]: every setting, where to find it, and what it does for your printer.
+- [[Fine-Tuning]]: what to tune after setup for the best prints, in order.
 - [[Updates]]: how to update Kiln OS from the Fluidd update button.
 - [[IFS-Filament-Unit]]: what the four-colour IFS does, and how to load, unload and swap filament.
 - [[Troubleshooting]]: common problems and what to try first.
