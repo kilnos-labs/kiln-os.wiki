@@ -395,6 +395,6 @@ These are for experienced users, over SSH as root. Most are a file under `/data/
 | `recovery-update.disable` | Stops Kiln OS from updating the recovery system. |
 | `plugins-root/.off` | Skips all plugin start-up scripts (if one keeps the printer from working). |
 
-**Kiln's own boot loader** (experimental, opt-in) is installed from the recovery screen: **Reboot / Power > Install Kiln's boot loader (experimental)**. Updates never install it. See `docs/own-boot-loader.md` in the repository.
+**Kiln's own boot loader** (opt-in) is installed from the recovery screen: **Reboot / Power > Install Kiln's boot loader**. It is offered only on known boards and asks twice. Updates never install it. See `docs/own-boot-loader.md` in the repository.
 
 **Going back to stock:** **Settings > System > Return to Flashforge firmware**. See [[Install]].

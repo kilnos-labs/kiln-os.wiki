@@ -1,24 +1,24 @@
 # Changelog Highlights
 
-*What changed in the last three releases, in plain words.*
+*The main changes, in plain words.*
 
-The main changes in the last three releases, in plain words. The full list is in the project's CHANGELOG.md.
+The full list is in the project's CHANGELOG.md.
 
-## v0.0.31
+## v1.0.0
 
-- The motor current settings for X, Y and Z were changed to values that other AD5X users report working well.
-- The first webcam is now named "Chamber/Bed" in Fluidd. The dead camera on the USB port is skipped, so the bed camera is the first camera.
-- Homing Y no longer resets the Z height when the head is already on its end stop.
-- The toolhead sensor goes back to its earlier state after an IFS colour swap.
-- The print start purges less filament when the colour is already in the nozzle.
-- Print start stops with a clear error if the bed or nozzle temperature is not a number.
-- A print with no saved Z height now runs the bed mesh first.
-- If Kiln OS has no record of a loaded slot, Unload now unloads the slot the IFS reports as loaded.
-- A failed IFS unload releases the slot, so you can pull the spool out by hand.
-- The board fan stays on during long macros, such as bed levelling, and turns off 30 seconds after the print or motors stop.
-- Wi-Fi no longer crashes at start-up on some USB adapters.
-- Wi-Fi regional settings are built into the system, so the country is set correctly.
+- The first stable release. Every 1.x release keeps plugins, slicer profiles, your config files and the update path working.
+- After you join a Wi-Fi network on the touch screen, its name and address show at once. A wrong password now says "Wrong password?".
+- The setup wizard stays on screen when you put filament back into the IFS, and its IFS tuning copes with a filament that comes out.
 
-## v0.0.29
+## New since v0.0.61 (the release candidates)
 
-- The touch screen says IFS everywhere: in the messages, the setup wizard and the print start text.
+- A fresh install starts with the touch calibration. If taps land in the wrong place, hold a finger still on the screen for 10 seconds to calibrate.
+- **Settings > System > Return to Flashforge firmware** puts the stock firmware back, and can remove Kiln OS's settings too.
+- NetworkManager runs Ethernet and Wi-Fi, and a saved network joins the first time.
+- Kiln OS uses 252 MB of memory by default. On printers with 512 MB, **Settings > System > Extended memory** turns the rest on.
+- Bed screw levelling: `BED_LEVEL_SCREWS_TUNE`.
+- The IFS buttons home the printer first.
+- A hung printer restarts by itself.
+- Plugins: Happy Hare in the catalog, and plugins can bring Klipper modules and git submodules.
+- Kiln's own boot loader, opt-in, from the recovery screen on known boards.
+- A test channel for release candidates.

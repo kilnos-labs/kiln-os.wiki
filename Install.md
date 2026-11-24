@@ -52,16 +52,14 @@ The `--check` command shows what the installer would do before it changes anythi
 
 ## Going back to stock
 
-Kiln OS keeps a copy of the stock system. To go back from Kiln OS, use the touch screen option "Restore stock", or run these commands over SSH:
+On the touch screen: **Settings > System > Return to Flashforge firmware**, then **Restart**. The printer restarts into the recovery system and opens the Return to Flashforge firmware page by itself. Nothing changes until you tap **Return to Flashforge** there and confirm.
 
-```
-ad5x-restore-stock --dry-run     # checks the saved stock copy
-ad5x-restore-stock --reboot      # puts stock back and restarts
-```
+- The page shows where it found Flashforge's files: the copy saved when Kiln OS was installed, or a USB stick with a copy made with **Save files to USB**, the install stick's backup folder, or Flashforge's own `AD5X-....tgz` from Flashforge's website.
+- It takes a few minutes. Don't switch the printer off until the screen says it is done. Then tap **Shut down** and switch the printer off and on: Flashforge's firmware starts and puts its own firmware back on the boards.
+- Kiln OS is removed from the main slot. Your Kiln settings stay on the printer for a later install, unless you tick **Also remove Kiln OS's settings and files**. The recovery system stays as a safety net until a Flashforge update writes over it.
+- If you installed Kiln's own boot loader, Flashforge's own boot loader goes back too whenever the printer's saved copy of it is found (the box is ticked by default).
 
-Stock then starts and stays on. Kiln OS stays on the printer, but stock does not use it.
-
-> **Warning: never install a Flashforge firmware update (a file named `AD5X-*.tgz`) while Kiln OS is installed.** The stock updater can write over the wrong part of the printer.
+Over SSH on Kiln OS: `ad5x-restore-stock --dry-run` checks only; `ad5x-restore-stock` asks, then restarts into the recovery system, where you confirm on the screen.
 
 ## If something goes wrong
 
