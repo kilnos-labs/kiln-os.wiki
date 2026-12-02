@@ -45,6 +45,8 @@ Then type `ENABLE_PLUGIN NAME=webslicer ROOT=1` in the console.
 
 **Open it** at `http://<your printer's address>:8484/`, on a phone or computer on the same network as the printer. If you don't know the address, type `WEBSLICER` in the console: it prints the link.
 
+**From Fluidd or Mainsail:** in Mainsail, **Kiln Fire** in the left menu opens it. In Fluidd (no custom menu entries), tap **WEBSLICER** in the macro panel: it prints the link with your printer's address.
+
 **Updates** come through Fluidd's and Mainsail's update panel, like the other Kiln plugins.
 
 ## Print something
