@@ -7,6 +7,7 @@
 - [[Fine Tuning|Fine-Tuning]]
 - [[Updates]]
 - [[IFS Filament Unit|IFS-Filament-Unit]]
+- [[Kiln Fire (phone slicer)|Kiln-Fire]]
 - [[Troubleshooting]]
 - [[Changelog Highlights|Changelog-Highlights]]
 - [[Hall of Bugs-ame|Hall-of-Bugs-ame]]

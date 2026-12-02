@@ -14,6 +14,7 @@ Kiln OS is a free replacement for the firmware that comes on the Flashforge Adve
 - [[Fine-Tuning]]: what to tune after setup for the best prints, in order.
 - [[Updates]]: how to update Kiln OS from the Fluidd update button.
 - [[IFS-Filament-Unit]]: what the four-colour IFS does, and how to load, unload and swap filament.
+- [[Kiln-Fire]]: slice and print from your phone with the Kiln Fire plugin.
 - [[Troubleshooting]]: common problems and what to try first.
 - [[Changelog-Highlights]]: the main changes in the last three releases.
 - [[Hall-of-Bugs-ame]]: thank you to the people who report bugs.
