@@ -4,6 +4,7 @@
 - [[Install]]
 - [[Quick Setup|Quick-Setup]]
 - [[Settings Guide|Settings-Guide]]
+- [[Recommended Settings|Recommended-Settings]]
 - [[Fine Tuning|Fine-Tuning]]
 - [[Updates]]
 - [[IFS Filament Unit|IFS-Filament-Unit]]
