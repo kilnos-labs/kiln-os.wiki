@@ -9,6 +9,7 @@
 - [[Updates]]
 - [[IFS Filament Unit|IFS-Filament-Unit]]
 - [[Kiln Fire (phone slicer)|Kiln-Fire]]
+- [[kiln-host (test feature)|kiln-host-(test-feature)]]
 - [[Troubleshooting]]
 - [[Changelog Highlights|Changelog-Highlights]]
 - [[Hall of Bugs-ame|Hall-of-Bugs-ame]]
