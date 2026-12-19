@@ -1,2 +1,1 @@
----
-*Kiln OS is free, open firmware for the AD5X. Not made by or endorsed by Flashforge.* · [Report a bug](https://github.com/djvalic/kiln-os/issues) · [Source code](https://github.com/djvalic/kiln-os) · [Releases](https://github.com/djvalic/kiln-os/releases) · [Sponsor](https://github.com/sponsors/djvalic)
+*Kiln OS is free, open firmware for 3D printers. Not made by or endorsed by any printer maker.* · [Report a bug](https://github.com/kilnos-labs/kiln-os/issues) · [Source code](https://github.com/kilnos-labs/kiln-os) · [Releases](https://github.com/kilnos-labs/kiln-os/releases) · [Sponsor](https://github.com/sponsors/djvalic)

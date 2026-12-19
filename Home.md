@@ -1,19 +1,31 @@
-![Kiln OS](images/kiln-lockup-single-dark.png)
+![Kiln OS: open firmware for 3D printers](images/kiln-lockup-dark.png)
 
 # Kiln OS
 
-*Free, open firmware for the AD5X.*
+*Free, open firmware for 3D printers.*
 
-Kiln OS is a free replacement for the firmware that comes on the Flashforge Adventurer 5X (AD5X). It is open: anyone can read how it works, and its parts are built from open software such as Klipper, Moonraker, Fluidd and HelixScreen. It runs the printer from a web page (Fluidd) and from the touch screen, supports the four-colour IFS filament unit, and includes a recovery system that can bring the printer back if an update or start-up goes wrong. Kiln OS is not made by or endorsed by Flashforge. Installing it replaces the printer's firmware, so read the install page first and back up your files.
+Kiln OS is a free replacement for the firmware that comes on a 3D printer. It is open: anyone can read how it works, and its parts are built from open software such as Klipper, Moonraker, Fluidd and HelixScreen. It runs the printer from a web page (Fluidd) and from the touch screen, and includes a recovery system that can bring the printer back if an update or start-up goes wrong. Installing it replaces the printer's firmware, so read the install page for your printer first and back up your files.
+
+Kiln OS is not made by or endorsed by Flashforge, Elegoo or any other printer maker. Their names and their printers' names are their trademarks.
+
+## Printers
+
+- **Flashforge Adventurer 5X (AD5X)**: stable.
+- **Flashforge Creator 5 / Creator 5 Pro**: experimental, no install files yet.
+- **Elegoo Neptune 4 Max**: experimental, no install files yet.
+
+Experimental means not for a printer you rely on. The full list, with who maintains each printer and where its documents are, is on the [project page](https://github.com/kilnos-labs/kiln-os#printers).
 
 ## Pages
+
+These pages describe the AD5X.
 
 - [[Install]]: how to install Kiln OS on an AD5X, and how to go back to stock.
 - [[Quick-Setup]]: the first hour after installing: the setup wizard step by step, and what to check afterwards.
 - [[Settings-Guide]]: every setting, where to find it, and what it does for your printer.
 - [[Fine-Tuning]]: what to tune after setup for the best prints, in order.
 - [[Updates]]: how to update Kiln OS from the Fluidd update button.
-- [[IFS-Filament-Unit]]: what the four-colour IFS does, and how to load, unload and swap filament.
+- [[IFS-Filament-Unit]]: what the AD5X's four-colour IFS does, and how to load, unload and swap filament.
 - [[Kiln-Fire]]: slice and print from your phone with the Kiln Fire plugin.
 - [[Troubleshooting]]: common problems and what to try first.
 - [[Changelog-Highlights]]: the main changes in the last three releases.
@@ -22,9 +34,9 @@ Kiln OS is a free replacement for the firmware that comes on the Flashforge Adve
 
 ## Found a bug?
 
-Please report it on the GitHub Issues page: https://github.com/djvalic/kiln-os/issues
+Please report it on the GitHub Issues page: https://github.com/kilnos-labs/kiln-os/issues
 
-A good report says what you were doing, what you expected, and what happened instead. If you can, add the log files from Fluidd (the Klipper log, and `wifi.log` for Wi-Fi problems). Do not post passwords or Wi-Fi keys in a report.
+A good report says which printer you have, what you were doing, what you expected, and what happened instead. If you can, add the log files from Fluidd (the Klipper log, and `wifi.log` for Wi-Fi problems). Do not post passwords or Wi-Fi keys in a report.
 
 ## Questions and chat
 
